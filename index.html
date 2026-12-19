@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="An educational password strength checker that helps users understand password security and improve their password practices.">
+
+    <title>Password Strength Checker | CyberShield</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- External JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">🛡️</span>
+            <span>CyberShield</span>
+        </div>
+
+        <div class="nav-label">
+            CYBER SECURITY AWARENESS
+        </div>
+    </header>
+
+
+    <!-- Main Application -->
+    <main class="main-container">
+
+        <!-- Introduction Section -->
+        <section class="hero">
+            <div class="hero-badge">
+                <span class="status-dot"></span>
+                PASSWORD SECURITY TOOL
+            </div>
+
+            <h1>
+                How Strong Is Your
+                <span>Password?</span>
+            </h1>
+
+            <p class="hero-description">
+                Check your password strength, identify security
+                weaknesses, and learn how to create stronger passwords.
+            </p>
+        </section>
+
+
+        <!-- Password Checker Card -->
+        <section class="checker-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Password Analyzer</h2>
+                    <p>Enter a test password to analyze its strength.</p>
+                </div>
+
+                <span class="lock-icon">🔐</span>
+            </div>
+
+
+            <!-- Password Input -->
+            <div class="input-section">
+
+                <label for="password">
+                    Enter your password
+                </label>
+
+                <div class="password-input-wrapper">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Type a test password..."
+                        autocomplete="off"
+                        spellcheck="false"
+                    >
+
+                    <button
+                        type="button"
+                        id="togglePassword"
+                        class="toggle-btn"
+                        aria-label="Show password"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+                <p class="privacy-note">
+                    🔒 Your password is processed locally in your browser.
+                    Do not enter passwords used for real accounts.
+                </p>
+
+            </div>
+
+
+            <!-- Strength Indicator -->
+            <div class="strength-section">
+
+                <div class="strength-heading">
+                    <span>Password Strength</span>
+
+                    <span id="strengthText" class="strength-label">
+                        Not Entered
+                    </span>
+                </div>
+
+                <div class="strength-meter">
+                    <div
+                        id="strengthBar"
+                        class="strength-progress"
+                    ></div>
+                </div>
+
+                <p id="strengthDescription" class="strength-description">
+                    Enter a password to see its strength.
+                </p>
+
+            </div>
+
+
+            <!-- Password Requirements -->
+            <div class="requirements-section">
+
+                <h3>Password Requirements</h3>
+
+                <p class="requirements-description">
+                    Your password should satisfy the following criteria:
+                </p>
+
+                <div class="requirements-grid">
+
+                    <div class="requirement" id="lengthCheck">
+                        <span class="check-icon">○</span>
+                        <span>At least 12 characters</span>
+                    </div>
+
+                    <div class="requirement" id="uppercaseCheck">
+                        <span class="check-icon">○</span>
+                        <span>Uppercase letters (A-Z)</span>
+                    </div>
+
+                    <div class="requirement" id="lowercaseCheck">
+                        <span class="check-icon">○</span>
+                        <span>Lowercase letters (a-z)</span>
+                    </div>
+
+                    <div class="requirement" id="numberCheck">
+                        <span class="check-icon">○</span>
+                        <span>Numbers (0-9)</span>
+                    </div>
+
+                    <div class="requirement" id="specialCheck">
+                        <span class="check-icon">○</span>
+                        <span>Special characters (!@#$...)</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Improvement Suggestions -->
+            <div class="suggestions-section">
+
+                <h3>Security Recommendations</h3>
+
+                <ul id="suggestionsList">
+                    <li>
+                        Enter a test password to receive personalized suggestions.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <!-- Reset Button -->
+            <button
+                type="button"
+                id="resetButton"
+                class="reset-btn"
+            >
+                ↻ Reset Checker
+            </button>
+
+        </section>
+
+
+        <!-- Educational Information -->
+        <section class="info-section">
+
+            <div class="info-icon">💡</div>
+
+            <div>
+                <h3>Why does password strength matter?</h3>
+
+                <p>
+                    Strong and unique passwords help protect your online
+                    accounts against unauthorized access. Avoid using
+                    personal information or reusing passwords across
+                    multiple platforms.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 CyberShield | Password Strength Checker
+        </p>
+
+        <p>
+            Built for Cyber Security Awareness
+        </p>
+
+    </footer>
+
+</body>
+</html>
